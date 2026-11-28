@@ -145,14 +145,16 @@ scenarios to work from.
 
 * The register matters because without real scenarios, every later layer
   is guesswork.
-* The terminology matters because without it, "agent identity" means a
-  cryptographic key to one group, a legal principal to another, and a
-  running process to a third.
+* The terminology matters because without it, a word like "subject" or
+  "intent" already means something different in one WG0 submission than
+  it does elsewhere, and nobody notices until two deliverables are
+  compared side by side.
 * The taxonomy matters because without it, every use case has to be read
   individually to tell whether it's actually similar to another.
-* The ontology matters because without it, a statement like "an agent acts
-  for a principal" has no fixed meaning two different systems could both
-  check against.
+* The ontology matters because without it, a rule like "a chain's validity
+  depends on every link in it" cannot be checked by a real system, and two
+  Working Groups could each build their own enforcement logic for the same
+  pattern and never notice they disagree.
 
 ### In Scope
 
