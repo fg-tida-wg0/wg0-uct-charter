@@ -1,9 +1,9 @@
-# FG-TIDA WG0: Use Cases, Taxonomy and Terminology (UCT)
+# FG-TIDA WG0: Use Cases, Terminology, Taxonomy and Ontology (UCTO)
 
 *Working title and acronym, open for revision.*
 
-WG0 maintains the shared terminology, taxonomy and use-case register that
-every other FG-TIDA Working Group relies on.
+WG0 maintains the shared terminology, taxonomy, ontology and use-case
+register that every other FG-TIDA Working Group relies on.
 
 ## Charter Information
 
@@ -17,7 +17,7 @@ every other FG-TIDA Working Group relies on.
 
 |Field|Content|
 |-|-|
-|Working group name and acronym|Use Cases, Taxonomy and Terminology (UCT), working title|
+|Working group name and acronym|Use Cases, Terminology, Taxonomy and Ontology (UCTO), working title|
 |Basis|The FG-TIDA Terms of Reference|
 |FG-TIDA ToR items covered|ToR Objective 1 (Terminology and Definitions)|
 |Chair(s) / co-chairs|Trisha Chakraborty; Lisa Bechtold|
