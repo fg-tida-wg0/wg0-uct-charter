@@ -52,7 +52,7 @@ area it knows well.
 AI agents, trust and identity are being studied in parallel by several FG-TIDA
 Working Groups, each developing its own deliverables on its own timeline.
 
-Three needs cut across all of them and belong to none of them individually.
+Four needs cut across all of them and belong to none of them individually.
 
 First, a shared vocabulary. Some terms already carry more than one
 definition in circulation within WG0's own register, found before any
@@ -82,6 +82,19 @@ whole chain, for example, and still look unrelated because they come from
 different sectors or different theme labels. Without a common taxonomy,
 each Working Group would have to discover that relationship independently,
 if it discovers it at all.
+
+Fourth, a way to state how concepts relate precisely enough for software to
+check it, not only what they mean or how they are categorized. Even once
+two use cases are known to depend on the same structural requirement,
+nothing yet states that relationship precisely enough to be tested
+automatically. This gap already exists inside FG-TIDA's own enforcement
+work: a Conformance verdict and a Reference are each well understood on
+their own, but nothing yet states that a verdict is produced only when an
+action has been evaluated against a specific, named Reference, and that
+where no evaluation occurred, the record is an Attested absence, never a
+verdict. Without that relationship stated as a rule, two independently
+built systems could each use the same terms correctly and still disagree
+on what a result means.
 
 This terminology, taxonomy and ontology work is the foundation other agentic
 AI governance efforts can build on: a shared, precise vocabulary for
