@@ -87,14 +87,11 @@ Fourth, a way to state how concepts relate precisely enough for software to
 check it, not only what they mean or how they are categorized. Even once
 two use cases are known to depend on the same structural requirement,
 nothing yet states that relationship precisely enough to be tested
-automatically. This gap already exists inside FG-TIDA's own enforcement
-work: a Conformance verdict and a Reference are each well understood on
-their own, but nothing yet states that a verdict is produced only when an
-action has been evaluated against a specific, named Reference, and that
-where no evaluation occurred, the record is an Attested absence, never a
-verdict. Without that relationship stated as a rule, two independently
+automatically. The same kind of gap already exists wherever an enforcement
+decision depends on whether a check actually took place: two independently
 built systems could each use the same terms correctly and still disagree
-on what a result means.
+on what a result means, unless that relationship is stated as a rule
+rather than left to each system's own interpretation.
 
 This terminology, taxonomy and ontology work is the foundation other agentic
 AI governance efforts can build on: a shared, precise vocabulary for
