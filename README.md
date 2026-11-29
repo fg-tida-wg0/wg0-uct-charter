@@ -1,4 +1,4 @@
-# WG0 charter: Use Cases and Terminology (UCT)
+# WG0 charter: Use Cases, Terminology, and Taxonomy (UCT)
 
 *Working title and acronym — open for revision.*
 
