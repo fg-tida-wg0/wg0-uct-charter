@@ -4,7 +4,7 @@
 
 Charter of Working Group 0 of the ITU-T Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA).
 
-WG0 maintains the shared terminology and the shared use-case register that every other FG-TIDA Working Group relies on.
+WG0 maintains the shared terminology and taxonomy and the shared use-case register that every other FG-TIDA Working Group relies on.
 
 **Status:** draft, initial proposal for discussion.
 The Working Group is provisional until FG-TIDA approves it at its first meeting in Paris (30 November to 1 December 2026).
