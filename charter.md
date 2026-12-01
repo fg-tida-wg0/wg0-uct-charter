@@ -9,7 +9,7 @@ register that every other FG-TIDA Working Group relies on.
 
 |||
 |-|-|
-|Charter version|0.10|
+|Charter version|1.0|
 |Date|2026-11-27|
 |Status|Draft, initial proposal for discussion|
 
