@@ -26,7 +26,7 @@ register that every other FG-TIDA Working Group relies on.
 |Mailing list|fgtidawg0@lists.itu.int|
 |Repository and issue tracker|Charter: fg-tida-wg0/wg0-uct-charter (this repository); Use-Case Register: fg-tida-wg0/use-cases; Glossary, Taxonomy and Ontology repositories: not yet created|
 |Working methods|TBD, to be discussed and agreed by the Working Group|
-|Charter status and version|Draft 0.10|
+|Charter status and version|Draft 1.0|
 
 ### Roles and Responsibilities
 
