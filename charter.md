@@ -236,7 +236,7 @@ scenarios to work from.
 |Target date|Milestone|
 |-|-|
 |2026-12 (Paris)|Charter presented; use-case register repository stewardship formally transferred to WG0; Working Group seed data covers all chartered Working Groups.|
-|2027-01 (Geneva)|Glossary v0.1 draft published, reconciling terminology proposals contributed to date; first list of terms needing a context-sensitive entry.|
+|2027-01 (Geneva)|Glossary v1.0 draft published, reconciling terminology proposals contributed to date; first list of terms needing a context-sensitive entry.|
 |2027-01 (Geneva)|Taxonomy labels agreed and published for comment; reviewer and editor roles filled.|
 |2027-Q1 end|First draft of the Taxonomy deliverable.|
 |2027-Q3 end|Taxonomy deliverable finalized.|
